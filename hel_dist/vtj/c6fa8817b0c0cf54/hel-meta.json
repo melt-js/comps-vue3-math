@@ -1,0 +1,149 @@
+{
+  "app": {
+    "name": "comps-vue3-math",
+    "app_group_name": "comps-vue3-math",
+    "git_repo_url": "",
+    "online_version": "2026.12.8-2",
+    "build_version": "2026.12.8-2",
+    "platform": "unpkg",
+    "create_at": "2026-12-08T16:07:35.182Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "comps-vue3-math",
+    "sub_app_version": "comps-vue3-math@2026.12.8-2",
+    "version_tag": "2026.12.8-2",
+    "src_map": {
+      "webDirPath": "",
+      "htmlIndexSrc": "https://melt-js.github.io/comps-vue3-math/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/index-gb8pTwTg.js",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/__vite-browser-external-BIHI7g3E.js",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/preload-helper-BDOVedde.js",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/shared-runtime-Cd2_1M-f.js",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/vendor-DQNlg5I0.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/index-gb8pTwTg.js",
+            "type": "module",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/preload-helper-BDOVedde.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/vendor-DQNlg5I0.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/shared-runtime-Cd2_1M-f.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Bold-Jm3AIy58.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Bold-waoOVXN0.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Italic-3WenGoN9.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Italic-BMLOBm91.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Regular-B22Nviop.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Regular-Dr94JaBh.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Math-Italic-DA0__PXp.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Math-Italic-flOr_0UB.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Math-Italic-t53AETM-.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Script-Regular-D5yQViql.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size1-Regular-C195tn64.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size4-Regular-DWFBv043.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/index.html",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/licenses/GPL-3.0.txt",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/licenses/JSXGraph-COPYRIGHT.txt",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/licenses/JSXGraph-LGPL-3.0.txt",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/licenses/JSXGraph-MIT.txt",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/licenses/MathLive-MIT.txt",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/licenses/PptxGenJS-MIT.txt",
+        "https://melt-js.github.io/comps-vue3-math/hel_dist/licenses/manim-web-MIT.txt"
+      ],
+      "srvModSrcList": [],
+      "srvModSrcIndex": ""
+    },
+    "html_content": "<!doctype html>\n<html lang=\"zh-CN\" class=\"math-standalone\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Math Components</title><script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.45/dist/vue.global.prod.js\"></script>  <script type=\"module\" crossorigin src=\"https://melt-js.github.io/comps-vue3-math/hel_dist/assets/index-gb8pTwTg.js\"></script>\n  <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-math/hel_dist/assets/preload-helper-BDOVedde.js\">\n  <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-math/hel_dist/assets/vendor-DQNlg5I0.js\">\n  <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-math/hel_dist/assets/shared-runtime-Cd2_1M-f.js\">\n  </head><body><div id=\"math-playground\"></div></body></html>\n",
+    "create_at": "2026-12-08T16:07:35.182Z",
+    "desc": "this version meta is created by hel-dev-utils@5.4.3"
+  }
+}
