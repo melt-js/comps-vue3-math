@@ -1,7 +1,7 @@
 {
   "protocol": "melt-vtj/1",
   "package": "@melt-js/comps-vue3-math",
-  "version": "2026.12.8-2",
+  "version": "2026.12.9-1",
   "library": "MeltCompsVue3Math",
   "assetsLibrary": "MeltCompsVue3MathMaterial",
   "components": [
@@ -34,7 +34,7 @@
     "MathMafsTransform",
     "MathMafsMovablePoint"
   ],
-  "material": "c6fa8817b0c0cf54/material.js",
-  "hel": "c6fa8817b0c0cf54/hel.js",
-  "umd": "c6fa8817b0c0cf54/umd.js"
+  "material": "5d6c438df48ed5cd/material.js",
+  "hel": "5d6c438df48ed5cd/hel.js",
+  "umd": "5d6c438df48ed5cd/umd.js"
 }

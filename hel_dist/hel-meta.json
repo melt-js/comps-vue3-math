@@ -3,17 +3,17 @@
     "name": "comps-vue3-math",
     "app_group_name": "comps-vue3-math",
     "git_repo_url": "",
-    "online_version": "2026.12.8-2",
-    "build_version": "2026.12.8-2",
+    "online_version": "2026.12.9-1",
+    "build_version": "2026.12.9-1",
     "platform": "unpkg",
-    "create_at": "2026-12-08T16:07:35.182Z"
+    "create_at": "2026-12-09T12:55:18.848Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
     "extract_mode": "build",
     "sub_app_name": "comps-vue3-math",
-    "sub_app_version": "comps-vue3-math@2026.12.8-2",
-    "version_tag": "2026.12.8-2",
+    "sub_app_version": "comps-vue3-math@2026.12.9-1",
+    "version_tag": "2026.12.9-1",
     "src_map": {
       "webDirPath": "https://melt-js.github.io/comps-vue3-math/hel_dist",
       "htmlIndexSrc": "https://melt-js.github.io/comps-vue3-math/hel_dist/index.html",
@@ -152,7 +152,7 @@
       "srvModSrcIndex": ""
     },
     "html_content": "<!doctype html>\n<html lang=\"zh-CN\" class=\"math-standalone\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Math Components</title><script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.45/dist/vue.global.prod.js\"></script>  <script type=\"module\" crossorigin src=\"https://melt-js.github.io/comps-vue3-math/hel_dist/assets/index-gb8pTwTg.js\"></script>\n  <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-math/hel_dist/assets/preload-helper-BDOVedde.js\">\n  <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-math/hel_dist/assets/vendor-DQNlg5I0.js\">\n  <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-vue3-math/hel_dist/assets/shared-runtime-Cd2_1M-f.js\">\n  </head><body><div id=\"math-playground\"></div></body></html>\n",
-    "create_at": "2026-12-08T16:07:35.182Z",
+    "create_at": "2026-12-09T12:55:18.848Z",
     "desc": "this version meta is created by hel-dev-utils@5.4.3"
   }
 }
